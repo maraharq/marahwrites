@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Marah Writes</title>
+  <meta name="description" content="Selected writing work by Marah Arquero — web copy, real estate content, science communication, technical writing, and ghostwriting for international clients.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #b8956a;
+      --dark: #1a1a18;
+      --cream: #f7f4ef;
+      --cream-mid: #efe9df;
+      --muted: #7a7570;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'DM Sans', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--cream);
+      color: var(--dark);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* NAV */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 4rem;
+      border-bottom: 1px solid var(--cream-mid);
+    }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: var(--dark);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--dark); }
+    .nav-links a.active { color: var(--dark); }
+
+    /* HEADER */
+    .page-header {
+      padding: 5rem 4rem 3rem;
+      max-width: 860px;
+    }
+
+    .page-label {
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+
+    .page-header h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .page-header p {
+      font-family: var(--sans);
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 520px;
+      line-height: 1.8;
+    }
+
+    /* DIVIDER */
+    .divider {
+      width: calc(100% - 8rem);
+      margin: 0 4rem;
+      height: 1px;
+      background: var(--cream-mid);
+    }
+
+    /* WORK ENTRIES */
+    .work-list {
+      padding: 0 4rem 4rem;
+    }
+
+    .work-entry {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 0 4rem;
+      padding: 3.5rem 0;
+      border-bottom: 1px solid var(--cream-mid);
+    }
+
+    .work-entry:last-child {
+      border-bottom: none;
+    }
+
+    .work-meta {
+      padding-top: 0.2rem;
+    }
+
+    .work-category {
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+      line-height: 1.6;
+    }
+
+    .work-years {
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 300;
+    }
+
+    .work-content h2 {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--dark);
+      margin-bottom: 1rem;
+    }
+
+    .work-content p {
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.85;
+      margin-bottom: 1.2rem;
+      max-width: 620px;
+    }
+
+    .work-content p em {
+      color: var(--dark);
+      font-style: italic;
+    }
+
+    .work-byline {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      color: var(--dark);
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .work-byline span {
+      color: var(--cream-mid);
+      user-select: none;
+    }
+
+    /* CTA */
+    .cta-section {
+      padding: 4rem 4rem 6rem;
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      border-top: 1px solid var(--cream-mid);
+    }
+
+    .cta-text {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      font-style: italic;
+      color: var(--dark);
+      max-width: 420px;
+      line-height: 1.4;
+    }
+
+    .cta-link {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cream);
+      background: var(--dark);
+      padding: 0.9rem 2rem;
+      text-decoration: none;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+
+    .cta-link:hover { background: var(--gold); }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--cream-mid);
+      padding: 2rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer p {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover { color: var(--dark); }
+
+    @media (max-width: 768px) {
+      nav { padding: 1.2rem 1.5rem; }
+      .nav-links { gap: 1.5rem; }
+      .page-header, .work-list, .cta-section, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .divider { width: calc(100% - 3rem); margin: 0 1.5rem; }
+      .work-entry { grid-template-columns: 1fr; gap: 0.6rem; }
+      .cta-section { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo">MarahWrites.</a>
+    <ul class="nav-links">
+      <li><a href="/work" class="active">Work</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <p class="page-label">Selected Work</p>
+    <h1>Writing samples &amp; published pieces.</h1>
+  </header>
+
+  <div class="divider"></div>
+
+  <section class="work-list">
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Web Copy &amp; Editorial</p>
+        <p class="work-years">2024–Present</p>
+      </div>
+      <div class="work-content">
+        <h2>Ghostwritten Editorial Journal: Award-Winning Luxury Builder, BC Canada</h2>
+        <p>Long-form editorial content for HR Pacific Construction, a luxury custom home builder operating across British Columbia's most challenging terrain, from mountain lots in the Columbia Valley to remote lakeside sites. Articles cover design collaboration processes, construction management, seasonal planning, and the architect-engineer-municipality relationship. Written to serve both search intent and high-value buyer trust. <em>The kind of content that earns a seven-figure client's confidence before they ever pick up the phone.</em></p>
+        <p class="work-byline">Confidential Client <span>·</span> BC, Canada <span>·</span> Ghostwritten via Impasto Creative Solutions</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">SEO Content</p>
+        <p class="work-years">2022–Present</p>
+      </div>
+      <div class="work-content">
+        <h2>50+ Neighborhood Guides Across US Real Estate Markets</h2>
+        <p>From hyper-local urban guides (Woodley Park, DC) to luxury small-town content (Middleburg, Virginia, median $1.15M) to statewide relocation guides (Wyoming). Ghostwritten for US-based clients, each piece built around where the buyer is in their decision. <em>Same content type. Three completely different readers. That's the point.</em></p>
+        <p class="work-byline">Confidential US Real Estate Clients <span>·</span> Ghostwritten <span>·</span> Samples available on request</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Science Communication · Editorial</p>
+        <p class="work-years">2024–Present</p>
+      </div>
+      <div class="work-content">
+        <h2>SDG-Aligned Science Writing: INSPIRED Platform</h2>
+        <p>Long-form science communication posts across three verticals, Food &amp; Agritech, Energy &amp; Climate Tech, and Circularity &amp; Recycling, written for a UN SDG-aligned global platform. Topics span livestock methane reduction, biofertilizer policy gaps, agricultural waste circularity, and climate adaptation in livestock systems. Pieces include <em>Methane, Microbes, and the Future of Beef</em>, <em>Biofertilizers Aren't New. So Why Are We Still Subsidizing Urea?</em>, <em>The Nitrogen Loop We Keep Breaking and How Biofertilizers Can Close It</em>, <em>Agricultural Waste Is an Oxymoron</em>, and <em>Climate Adaptation in Livestock Is Underrated and Underfunded.</em> <em>Science made readable. Policy made visible.</em></p>
+        <p class="work-byline">Published <span>·</span> INSPIRED Platform <span>·</span> By Marah Arquero</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Agency Copy</p>
+        <p class="work-years">2022–Present</p>
+      </div>
+      <div class="work-content">
+        <h2>Lead Copywriter: Impasto Creative Solutions</h2>
+        <p>Website copy, newsletters, and long-form content as the lead writer at a Manila-based creative agency, writing across industries, brand voices, and content formats. <em>Every word has a job to do.</em></p>
+        <p class="work-byline">Impasto Creative Solutions <span>·</span> Manila, Philippines</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Published Journalism</p>
+        <p class="work-years">2018 · 2021 · 2023</p>
+      </div>
+      <div class="work-content">
+        <h2>Bylined Science Articles: BusinessMirror &amp; DA-Livestock Biotech</h2>
+        <p>Science communication pieces covering landmark events in Philippine livestock biotechnology, from the first National Biotechnology Week held in the Visayas, to the 17th NBW spotlighting homegrown agribiotechnology innovations, to a regulatory training piece on GM animals originally published in 2018 and later republished in BusinessMirror's Science section. <em>Written to satisfy expert reviewers and remain accessible to a general reading public.</em></p>
+        <p class="work-byline">Published <span>·</span> BusinessMirror <span>·</span> DA-Livestock Biotech <span>·</span> By Marah Agaton-Arquero</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Institutional &amp; Government Content</p>
+        <p class="work-years">2017–2023</p>
+      </div>
+      <div class="work-content">
+        <h2>Event Coverage &amp; Institutional Features: Philippine Carabao Center &amp; DA-LBC</h2>
+        <p>News features, event coverage, and institutional articles produced for two Philippine government agencies, documenting capacity-building trainings, international biotechnology symposia, and regional research milestones. Pieces include coverage of the 6th International Livestock Biotechnology Symposium linking livestock science to climate resilience, a feature on CapSU's entry into regional biotech research, DA-LBC's novice-level biotechnology techniques training, and a 2017 address connecting livestock biotech to Ambisyon Natin 2040. <em>Government-grade accuracy. Readable by anyone who matters.</em></p>
+        <p class="work-byline">Philippine Government <span>·</span> DA-Livestock Biotech &amp; Philippine Carabao Center</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Technical Writing</p>
+        <p class="work-years">2020–2024</p>
+      </div>
+      <div class="work-content">
+        <h2>Government Technical Content: PH Ministry of Science &amp; Agriculture</h2>
+        <p>White papers, position papers, scientific manuscripts, and instructional materials for two Philippine government ministries, including content supporting patent-pending biotechnology inventions. A social piece from this engagement reached 3,800 people and was <em>republished by a national daily newspaper.</em></p>
+        <p class="work-byline">Philippine Government <span>·</span> DOST &amp; DA</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Technical Writing</p>
+        <p class="work-years">2011–2016</p>
+      </div>
+      <div class="work-content">
+        <h2>Technical Documentation: DOST &amp; Livestock Biotechnology Center</h2>
+        <p>Technical and institutional publications produced for the Department of Science and Technology and the DA-Livestock Biotechnology Center, including a copyedited product description for the QuiCkArE diagnostic test kit, an illustrated R&amp;D catalog documenting active livestock biotechnology projects under the DA-Biotechnology Program, and documentation for Philippine projects under the DOST-supported SEA-EU-Net initiative and the EU's Seventh Framework Programme. <em>Complex science. Clean, precise output.</em></p>
+        <p class="work-byline">Philippine Government <span>·</span> DOST &amp; DA-Livestock Biotechnology Center <span>·</span> QuiCkArE Test Kit Product Description: Copyedited</p>
+      </div>
+    </article>
+
+    <article class="work-entry">
+      <div class="work-meta">
+        <p class="work-category">Booklets &amp; Institutional Publications</p>
+        <p class="work-years">2009 · 2016</p>
+      </div>
+      <div class="work-content">
+        <h2>Institutional Publications: Tanging Yaman Foundation &amp; Livestock Biotechnology Center</h2>
+        <p>Two early institutional publications spanning faith-based community journalism and government science communication. <em>The Christotokos</em> (Vol. 2, Issue 2, March 2009) was an editorial contribution to Tanging Yaman Foundation's community newsletter. The <em>On-going Livestock Researches under the DA-Biotechnology Program</em> booklet (2016) is an illustrated research catalog produced for the DA-Livestock Biotechnology Center at the Philippine Carabao Center, documenting active R&amp;D projects for industry stakeholders. <em>Where the writing started and what it was always building toward.</em></p>
+        <p class="work-byline">Published <span>·</span> Tanging Yaman Foundation, Inc. <span>·</span> DA-Livestock Biotechnology Center, PCC</p>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="cta-section">
+    <p class="cta-text">The work you need already has a writer.</p>
+    <a href="/contact" class="cta-link">Let's Work Together</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Marah Writes. All rights reserved.</p>
+    <p><a href="/contact">Contact</a></p>
+  </footer>
+
+</body>
+</html>

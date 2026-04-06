@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Marah Writes</title>
+  <meta name="description" content="Flat-rate content services for brands that take their words seriously. Real estate guides, web copy, technical writing, science communication, and ghostwriting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #b8956a;
+      --dark: #1a1a18;
+      --cream: #f7f4ef;
+      --cream-mid: #efe9df;
+      --muted: #7a7570;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'DM Sans', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--cream);
+      color: var(--dark);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* NAV */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 4rem;
+      border-bottom: 1px solid var(--cream-mid);
+    }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: var(--dark);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--dark); }
+
+    /* HEADER */
+    .page-header {
+      padding: 5rem 4rem 3rem;
+      max-width: 860px;
+    }
+
+    .page-label {
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+
+    .page-header h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .page-header p {
+      font-family: var(--sans);
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 520px;
+      line-height: 1.8;
+    }
+
+    /* DIVIDER */
+    .divider {
+      width: calc(100% - 8rem);
+      margin: 0 4rem;
+      height: 1px;
+      background: var(--cream-mid);
+    }
+
+    /* SERVICES GRID */
+    .services {
+      padding: 4rem 4rem 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+
+    .service-card {
+      padding: 3rem;
+      border-bottom: 1px solid var(--cream-mid);
+      border-right: 1px solid var(--cream-mid);
+      transition: background 0.3s;
+    }
+
+    .service-card:nth-child(even) {
+      border-right: none;
+    }
+
+    .service-card:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .service-card:hover {
+      background: var(--cream-mid);
+    }
+
+    .service-type {
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+    }
+
+    .service-name {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--dark);
+      margin-bottom: 1.2rem;
+    }
+
+    .service-desc {
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 1.2rem;
+    }
+
+    .service-turnaround {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: var(--dark);
+      font-style: italic;
+      letter-spacing: 0.02em;
+    }
+
+    /* CTA SECTION */
+    .cta-section {
+      padding: 4rem 4rem 6rem;
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+    }
+
+    .cta-text {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      font-style: italic;
+      color: var(--dark);
+      max-width: 420px;
+      line-height: 1.4;
+    }
+
+    .cta-link {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cream);
+      background: var(--dark);
+      padding: 0.9rem 2rem;
+      text-decoration: none;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+
+    .cta-link:hover { background: var(--gold); }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--cream-mid);
+      padding: 2rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer p {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover { color: var(--dark); }
+
+    @media (max-width: 768px) {
+      nav, .page-header, .divider, .services, .cta-section, footer {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+      .divider { width: calc(100% - 3rem); margin: 0 1.5rem; }
+      .services { grid-template-columns: 1fr; }
+      .service-card { border-right: none; }
+      .service-card:nth-last-child(-n+2) { border-bottom: 1px solid var(--cream-mid); }
+      .service-card:last-child { border-bottom: none; }
+      .cta-section { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+      nav { padding: 1.2rem 1.5rem; }
+      .nav-links { gap: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo">MarahWrites.</a>
+    <ul class="nav-links">
+      <li><a href="/#work">Work</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="mailto:hello@marahwrites.com">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <p class="page-label">Services</p>
+    <h1>Flat-rate services for content that ranks, converts, and holds its ground.</h1>
+  </header>
+
+  <div class="divider"></div>
+
+  <section class="services">
+
+    <div class="service-card">
+      <p class="service-type">Real Estate Content</p>
+      <h2 class="service-name">Neighborhood &amp; Relocation Guides</h2>
+      <p class="service-desc">Long-form, hyperlocal guides written for buyers at every stage of the decision: urban neighborhoods, luxury markets, and statewide relocation content. SEO-structured and ghostwritten to sound like it came from someone who actually lives there.</p>
+      <p class="service-turnaround">Turnaround: 3–5 days per piece</p>
+    </div>
+
+    <div class="service-card">
+      <p class="service-type">Web Copy</p>
+      <h2 class="service-name">Website Package</h2>
+      <p class="service-desc">Brand-aligned web copy across 5–7 pages, including Home, About, Services, and Contact. Built around your ideal client, not generic filler. SEO structure and meta descriptions included. Two rounds of revisions included.</p>
+      <p class="service-turnaround">Turnaround: 2 weeks</p>
+    </div>
+
+    <div class="service-card">
+      <p class="service-type">SEO Content</p>
+      <h2 class="service-name">Blog Package</h2>
+      <p class="service-desc">Two long-form posts per month (800–1,500 words each), researched and optimized for target keywords. Written to earn real readership, not just traffic. One round of revisions included.</p>
+      <p class="service-turnaround">Turnaround: 3–5 days per piece</p>
+    </div>
+
+    <div class="service-card">
+      <p class="service-type">Technical Writing</p>
+      <h2 class="service-name">White Paper or Position Paper</h2>
+      <p class="service-desc">Research-backed long-form documents for institutions, agencies, and B2B brands, structured for both expert reviewers and decision-makers. Scope ranges from 2,500 to 10,000 words. Two rounds of revisions included.</p>
+      <p class="service-turnaround">Turnaround: 1–4 weeks depending on scope</p>
+    </div>
+
+    <div class="service-card">
+      <p class="service-type">Science Communication</p>
+      <h2 class="service-name">Research Translation</h2>
+      <p class="service-desc">Complex science made clear, covering agritech, biotechnology, sustainability, and SDG-aligned content written for general audiences without losing technical integrity. Formats include articles, briefings, institutional features, and platform content.</p>
+      <p class="service-turnaround">Turnaround: 3–5 days per piece</p>
+    </div>
+
+    <div class="service-card">
+      <p class="service-type">Ghostwriting</p>
+      <h2 class="service-name">Editorial Journal or Thought Leadership</h2>
+      <p class="service-desc">Long-form editorial content written entirely in your voice, for brand journals, industry publications, and executive platforms. Fully confidential. Scope and turnaround determined per project.</p>
+      <p class="service-turnaround">Scope and turnaround per project</p>
+    </div>
+
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="cta-section">
+    <p class="cta-text">Not sure which service fits your project? Let's find out.</p>
+    <a href="mailto:hello@marahwrites.com" class="cta-link">Email Me</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Marah Writes. All rights reserved.</p>
+    <p><a href="mailto:hello@marahwrites.com">hello@marahwrites.com</a></p>
+  </footer>
+
+</body>
+</html>
